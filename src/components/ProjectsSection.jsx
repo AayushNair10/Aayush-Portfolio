@@ -41,6 +41,32 @@ const projects = [
     ],
     githubUrl: "https://github.com/AayushNair10/VirtuVoyage",
   },
+  {
+    id: 4,
+    title: "ShardedBank",
+    description:
+      "A fault-tolerant distributed banking system using Multi-Paxos and Two-Phase Commit for cross-shard transaction atomicity.",
+    image: "/projects/project4.png",
+    tags: [
+      "Python",
+      "Multi-Paxos",
+      "Two-Phase Commit",
+    ],
+    githubUrl: "https://github.com/AayushNair10/ShardedBank-Distributed-Transaction-Processing-with-2PC-Multi-Paxos",
+  },
+  {
+    id: 5,
+    title: "Linear PBFT Consensus",
+    description:
+      "A Byzantine fault-tolerant distributed banking system tolerating up to 2 malicious nodes in a 7-node cluster, with O(n) communication and view-change recovery.",
+    image: "/projects/project5.png",
+    tags: [
+      "Python",
+      "Byzantine Fault Tolerance",
+      "Distributed Consensus",
+    ],
+    githubUrl: "https://github.com/AayushNair10/Linear-PBFT-Consensus-for-Byzantine-Fault-Tolerance",
+  },
 ];
 
 
